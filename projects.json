@@ -36,13 +36,13 @@
     "alt": "Markdown document rendered in the axiomd light reading theme"
   },
   {
-    "repo": "wayfarer-files",
-    "name": "Wayfarer Files",
+    "repo": "astrofarer",
+    "name": "Astrofarer",
     "category": "Desktop applications",
     "platform": "COSMIC",
     "description": "A file manager derived from COSMIC Files, focused on everyday usability and reliable file operations.",
-    "instructions": "Follow the RPM or Pop!_OS DEB packaging guide. Installing Wayfarer replaces the system COSMIC Files package.",
-    "guide": "https://github.com/IllyaYalovyy/wayfarer-files/blob/main/packaging/README.md"
+    "instructions": "Follow the RPM or Pop!_OS DEB packaging guide. Installing Astrofarer replaces the system COSMIC Files package.",
+    "guide": "https://github.com/IllyaYalovyy/astrofarer/blob/main/packaging/README.md"
   },
   {
     "repo": "cosmic-ext-applet-ai-quota",
@@ -60,7 +60,10 @@
     "platform": "COSMIC",
     "description": "Track system resources in the panel, with a meter for each CPU core and detailed readings a click away.",
     "instructions": "Download the Fedora 45 x86_64 RPM and SHA256SUMS, verify the checksum, install with dnf and add Pulse to the panel.",
-    "guide": "https://github.com/IllyaYalovyy/cosmic-ext-applet-pulse#fedora-rpm"
+    "guide": "https://github.com/IllyaYalovyy/cosmic-ext-applet-pulse#fedora-rpm",
+    "image": "images/pulse.webp",
+    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/cosmic-ext-applet-pulse/main/docs/pulse-readings.png",
+    "alt": "Pulse in the COSMIC panel with CPU, memory, network and disk readings"
   },
   {
     "repo": "claudometer",
