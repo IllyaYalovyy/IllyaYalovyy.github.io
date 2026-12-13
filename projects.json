@@ -54,7 +54,10 @@
     "platform": "COSMIC",
     "description": "See how close Claude Code and Codex are to their usage limits directly in the panel or dock.",
     "instructions": "Install the Fedora 45 x86_64 release RPM with dnf, then add AI Quota to your panel or dock in COSMIC Settings.",
-    "guide": "https://github.com/IllyaYalovyy/cosmic-ext-applet-ai-quota#fedora-45-rpm"
+    "guide": "https://github.com/IllyaYalovyy/cosmic-ext-applet-ai-quota#fedora-45-rpm",
+    "image": "images/ai-quota.png",
+    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/cosmic-ext-applet-ai-quota/main/docs/screenshots/usage-popup.png",
+    "alt": "AI Quota popup showing Claude and Codex usage limits and reset times"
   },
   {
     "repo": "cosmic-ext-applet-pulse",
