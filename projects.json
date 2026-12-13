@@ -69,30 +69,6 @@
     "alt": "Pulse in the COSMIC panel with CPU, memory, network and disk readings"
   },
   {
-    "repo": "claudometer",
-    "name": "Claudometer",
-    "category": "Panel applets & extensions",
-    "platform": "GNOME Shell",
-    "description": "Monitor Claude Code and Codex usage limits from the GNOME top bar.",
-    "instructions": "Install the release ZIP with gnome-extensions install --force followed by the ZIP filename. Log back in and enable Claudometer.",
-    "guide": "https://github.com/IllyaYalovyy/claudometer#install",
-    "image": "images/claudometer.webp",
-    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/claudometer/main/docs/screenshot.png",
-    "alt": "Claudometer usage display in GNOME Shell"
-  },
-  {
-    "repo": "stock-dock",
-    "name": "Stock Dock",
-    "category": "Panel applets & extensions",
-    "platform": "GNOME Shell",
-    "description": "Rotate stock prices in the top bar and receive alerts when a ticker crosses a configured threshold.",
-    "instructions": "Link the extension into your user extensions directory, compile its schemas, log back in and enable Stock Dock in Extensions.",
-    "guide": "https://github.com/IllyaYalovyy/stock-dock#install-local-dev",
-    "image": "images/stock-dock.webp",
-    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/stock-dock/main/docs/screenshots/stockdock-panel.png",
-    "alt": "Stock Dock ticker in the GNOME top panel"
-  },
-  {
     "repo": "ktask-rs",
     "name": "ktask RS",
     "category": "Developer & creative tools",
