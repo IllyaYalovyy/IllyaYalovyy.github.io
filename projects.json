@@ -41,8 +41,11 @@
     "category": "Desktop applications",
     "platform": "COSMIC",
     "description": "A file manager derived from COSMIC Files, focused on everyday usability and reliable file operations.",
-    "instructions": "Follow the RPM or Pop!_OS DEB packaging guide. Installing Astrofarer replaces the system COSMIC Files package.",
-    "guide": "https://github.com/IllyaYalovyy/astrofarer/blob/main/packaging/README.md"
+    "instructions": "Install the RPM or DEB for your distribution, then launch Astrofarer. It can coexist with COSMIC Files.",
+    "guide": "https://github.com/IllyaYalovyy/astrofarer/blob/main/packaging/README.md",
+    "image": "images/astrofarer.png",
+    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/astrofarer/main/docs/screenshots/folder-properties.png",
+    "alt": "Astrofarer showing a folder’s properties and permissions beside the file list"
   },
   {
     "repo": "cosmic-ext-applet-ai-quota",
