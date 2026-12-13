@@ -84,7 +84,10 @@
     "platform": "Desktop IDE",
     "description": "A Rust IDE workbench with a docked source tree, tabbed documents and a reusable plugin platform.",
     "instructions": "Clone the repository and run cargo run from its root to start the workbench.",
-    "guide": "https://github.com/IllyaYalovyy/RetroWork#run-the-demo"
+    "guide": "https://github.com/IllyaYalovyy/RetroWork#run-the-demo",
+    "image": "images/retrowork.png",
+    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/RetroWork/main/docs/screenshots/rust-workbench.png",
+    "alt": "RetroWork showing a Rust project tree, the source editor, and Cargo test results"
   },
   {
     "repo": "avz",
