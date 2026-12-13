@@ -75,7 +75,10 @@
     "platform": "Terminal",
     "description": "Supervise AI coding tasks from a terminal workspace with review gates and observable success criteria.",
     "instructions": "From a checkout, run cargo run --locked -- --demo to explore the interface. Use make install for the ktask command.",
-    "guide": "https://github.com/IllyaYalovyy/ktask-rs#readme"
+    "guide": "https://github.com/IllyaYalovyy/ktask-rs#readme",
+    "image": "images/ktask.png",
+    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/ktask-rs/main/docs/screenshots/current-task.png",
+    "alt": "ktask current-task view showing workflow stages, activity, and the task brief"
   },
   {
     "repo": "RetroWork",
