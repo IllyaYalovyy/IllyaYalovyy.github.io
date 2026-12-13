@@ -13,3 +13,7 @@
 #games:target ~ section:not(:has(article[data-topics~="games"])){display:none}
 #android:target ~ section article:not([data-topics~="android"]),
 #android:target ~ section:not(:has(article[data-topics~="android"])){display:none}
+
+.videos { display: grid; gap: .85rem; padding: .65rem; background: #eaf0f1; }
+.videos iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+.videos a { display: inline-block; margin-top: .25rem; }

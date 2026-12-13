@@ -43,6 +43,17 @@ def card(project):
     preview = ""
     if "image" in project:
         preview = f'<a class="preview" href="{project["image"]}"><img loading="lazy" src="{project["image"]}" alt="{escape(project["alt"])}"></a>'
+    if project.get("videos"):
+        videos = []
+        for number, video in enumerate(project["videos"], 1):
+            video_id = escape(video, quote=True)
+            title = f'{project["name"]} demo {number}'
+            videos.append(
+                f'<div><iframe src="https://www.youtube-nocookie.com/embed/{video_id}" '
+                f'title="{escape(title)}" loading="lazy" allowfullscreen></iframe>'
+                f'{link("https://youtu.be/" + video, f"Watch demo {number} on YouTube")}</div>'
+            )
+        preview = f'<div class="videos">{"".join(videos)}</div>'
     description = f'<p>{escape(project["description"])}</p>' if project.get("description") else ""
     setup = ""
     if project.get("instructions"):

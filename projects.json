@@ -117,7 +117,8 @@
     "platform": "Command line",
     "description": "Render an MP3 as a music-reactive video using shader presets and GPU or software rendering.",
     "instructions": "Install FFmpeg, clone the repository and run cargo install --path crates/avz-cli. Check the installation with avz --version.",
-    "guide": "https://github.com/IllyaYalovyy/avz#install"
+    "guide": "https://github.com/IllyaYalovyy/avz#install",
+    "videos": ["Hh4fcABbGKo", "u0yEHUFGLmU"]
   },
   {
     "repo": "axiolog",
