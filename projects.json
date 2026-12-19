@@ -73,15 +73,21 @@
   },
   {
     "repo": "ktask-rs",
-    "name": "ktask RS",
+    "name": "ktask-mk4",
     "category": "Developer & creative tools",
     "platform": "Terminal",
-    "description": "Supervise AI coding tasks from a terminal workspace with review gates and observable success criteria.",
-    "instructions": "From a checkout, run cargo run --locked -- --demo to explore the interface. Use make install for the ktask command.",
+    "description": "An autonomous software development workspace rebuilt from the ground up using data collected from earlier versions. Queue tasks for Claude Code or Codex, follow the configurable development and review workflow, discuss decisions with the AI lead, and track delivery and project health.",
+    "instructions": "Requires Linux, Git, bubblewrap and an authenticated Claude Code or Codex CLI. From a checkout, run cargo install --path . --locked, then use ktask-mk4 init to register a project and launch ktask-mk4 from its folder.",
     "guide": "https://github.com/IllyaYalovyy/ktask-rs#readme",
     "image": "images/ktask.png",
     "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/ktask-rs/main/docs/screenshots/current-task.png",
-    "alt": "ktask current-task view showing workflow stages, activity, and the task brief"
+    "alt": "ktask-mk4 Current screen showing workflow stages, repair activity, the selected step and task acceptance criteria.",
+    "screenshots": [
+      {
+        "image": "images/ktask-queue.png",
+        "alt": "ktask-mk4 Queue screen showing ordered tasks, dependencies and the selected task details."
+      }
+    ]
   },
   {
     "repo": "RetroWork",
@@ -138,13 +144,19 @@
   },
   {
     "id": "klad",
-    "name": "klad",
+    "name": "Retro Treasure Dungeon",
     "category": "Games",
-    "platform": "Game",
-    "status": "coming soon...",
-    "description": "A remake of the 1987 BK-0010-01 maze game. Climb ladders, collect treasure and find keys to open gates while evading the keepers. Explore 80 recovered mazes and five bonus rooms.",
-    "image": "images/klad.webp",
-    "alt": "The first KLAD II labyrinth, with treasure chests on torchlit platforms, ladders above water and the player beside a locked gate."
+    "platform": "Game · Linux · Windows",
+    "status": "v1.0.0 · Coming soon",
+    "description": "A pixel-art maze adventure across 85 rooms in five dungeons: Amber Halls, Mossy Crypt, Frost Caverns, Ember Forge and Sunken Vault. Climb ladders, cross bridges, blast through crumbling masonry, dodge hooded guards and unlock gates to carry your treasure out through the glowing arch.",
+    "image": "images/retro-treasure-dungeon.webp",
+    "alt": "Retro Treasure Dungeon title screen with a golden pixel-art logo and the dungeon selection menu.",
+    "screenshots": [
+      {
+        "image": "images/retro-treasure-dungeon-gameplay.webp",
+        "alt": "Amber Halls room 3, with torchlit brick platforms, ladders, pools of water, treasure and a hooded guard."
+      }
+    ]
   },
   {
     "id": "crossgridfive",

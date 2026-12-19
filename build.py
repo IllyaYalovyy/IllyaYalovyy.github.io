@@ -41,8 +41,10 @@ def card(project):
     else:
         version = escape(project["status"])
     preview = ""
-    if "image" in project:
-        preview = f'<a class="preview" href="{project["image"]}"><img loading="lazy" src="{project["image"]}" alt="{escape(project["alt"])}"></a>'
+    screenshots = ([project] if "image" in project else []) + project.get("screenshots", [])
+    for screenshot in screenshots:
+        image = escape(screenshot["image"], quote=True)
+        preview += f'<a class="preview" href="{image}"><img loading="lazy" src="{image}" alt="{escape(screenshot["alt"])}"></a>'
     if project.get("videos"):
         videos = []
         for number, video in enumerate(project["videos"], 1):

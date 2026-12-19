@@ -35,9 +35,10 @@ for project in projects:
     if slug in seen or not re.fullmatch(r'[A-Za-z0-9_-]+', slug):
         raise ValueError(f"Duplicate or invalid project ID: {slug}")
     seen.add(slug)
-    if "image" in project:
-        image = Path(project["image"])
-        if image.parent != Path("images") or not (Path("docs") / image).is_file() or not project["alt"]:
+    screenshots = ([project] if "image" in project else []) + project.get("screenshots", [])
+    for screenshot in screenshots:
+        image = Path(screenshot["image"])
+        if image.parent != Path("images") or not (Path("docs") / image).is_file() or not screenshot["alt"]:
             raise ValueError(f"Invalid screenshot or alt text: {slug}")
     if not repo:
         continue
