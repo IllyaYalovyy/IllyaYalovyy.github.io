@@ -3,6 +3,10 @@
     "guide": "0f19ec41f91f14a80dac712d703e80eac8d5aa0c",
     "screenshot": "c668c71bed1aad9c70512280ad993279d824cac7"
   },
+  "astrofarer": {
+    "guide": "a1b197cdd0ca890430499cf1b1013e61897ac6b7",
+    "screenshot": "fa197a5e120621314448becfa2c948928b752c0c"
+  },
   "avz": {
     "guide": "13003fb38a66aa56b6123ce00fb84b81f1a3ffe2"
   },
@@ -31,9 +35,5 @@
   "rttx": {
     "guide": "d93ff9a80bcfdcb03a808cedf01ed7e0cdb71156",
     "screenshot": "f8cd9332607d604a732f27cee5edfb3c7e100888"
-  },
-  "astrofarer": {
-    "guide": "a1b197cdd0ca890430499cf1b1013e61897ac6b7",
-    "screenshot": "3a9015fe66d4bf9f9c940a4f0089590d3f94d075"
   }
 }

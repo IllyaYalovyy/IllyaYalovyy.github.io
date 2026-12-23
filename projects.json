@@ -44,8 +44,8 @@
     "instructions": "Install the RPM or DEB for your distribution, then launch Astrofarer. It can coexist with COSMIC Files.",
     "guide": "https://github.com/IllyaYalovyy/astrofarer/blob/main/packaging/README.md",
     "image": "images/astrofarer.png",
-    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/astrofarer/main/docs/screenshots/folder-properties.png",
-    "alt": "Astrofarer showing a folder’s properties and permissions beside the file list"
+    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/astrofarer/main/docs/screenshots/split-view.png",
+    "alt": "Astrofarer showing split-pane file lists with tabs, date grouping and active copy progress"
   },
   {
     "repo": "cosmic-ext-applet-ai-quota",
