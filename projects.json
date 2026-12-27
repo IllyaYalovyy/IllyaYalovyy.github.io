@@ -94,12 +94,12 @@
     "name": "RetroWork",
     "category": "Developer & creative tools",
     "platform": "Desktop IDE",
-    "description": "A Rust IDE workbench with a docked source tree, tabbed documents and a reusable plugin platform.",
-    "instructions": "Clone the repository and run cargo run from its root to start the workbench.",
-    "guide": "https://github.com/IllyaYalovyy/RetroWork#run-the-demo",
+    "description": "Edit and debug Rust projects, run Cargo tests, inspect coverage and review Git changes alongside your code.",
+    "instructions": "Install the Fedora RPM with dnf or the Ubuntu DEB with apt. To run from source, unpack the archive and run cargo run --locked.",
+    "guide": "https://github.com/IllyaYalovyy/RetroWork#install-on-linux",
     "image": "images/retrowork.png",
     "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/RetroWork/main/docs/screenshots/rust-workbench.png",
-    "alt": "RetroWork showing a Rust project tree, the source editor, and Cargo test results"
+    "alt": "RetroWork with the project tree and outline, selected Rust code in metrics.rs, Cargo test results and a Codex review in the Comments panel"
   },
   {
     "repo": "avz",
