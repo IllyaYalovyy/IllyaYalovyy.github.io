@@ -35,7 +35,7 @@ def card(project):
     if repo:
         release = inventory[repo]["latestRelease"]
         version = link(release["url"], release["tagName"]) if release else "No GitHub release"
-        guide_label = "Project vision" if repo == "axiolog" else "Setup guide"
+        guide_label = "Setup guide"
         links = f'<div class="links">{link(project["guide"], guide_label)} {link(OWNER + "/" + repo, "Source")}</div>'
         tracking = " data-github"
     else:

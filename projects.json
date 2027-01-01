@@ -1,15 +1,15 @@
 [
   {
     "repo": "rttx",
-    "name": "rttx",
+    "name": "rttx · Iced",
     "category": "Desktop applications",
-    "platform": "GNOME",
-    "description": "Arrange terminal panes in named workspaces and keep frequently used commands within reach.",
-    "instructions": "On Debian or Ubuntu, download the amd64 DEB and install it with apt. Fedora COPR and Flatpak instructions are also available.",
+    "platform": "Linux · COSMIC",
+    "description": "Arrange local and SSH terminal panes in tabs. Host-side servers keep programs, screens and scrollback alive across disconnects and window restarts. The GTK4 version is on hold.",
+    "instructions": "Version 2 (alpha) is distributed as rttx-iced for Linux x86-64. Download its DEB or matching Fedora 44/45 RPM when available. Remove the GTK4 rttx package before installing.",
     "guide": "https://github.com/IllyaYalovyy/rttx#install",
     "image": "images/rttx.webp",
-    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/rttx/mainline/clients/rttx/data/screenshots/rttx-workspaces.png",
-    "alt": "Named terminal workspaces with three split panes and the Places panel"
+    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/rttx/main/crates/rttx/tests/screens/tools-hosts.png",
+    "alt": "Iced terminal with local and remote tabs, and the hosts panel open"
   },
   {
     "repo": "axiotask",
@@ -18,10 +18,21 @@
     "platform": "Linux · Android",
     "description": "Manage Google Tasks offline with quick capture, smart views, search and bulk edits.",
     "instructions": "Download the RPM, DEB or Flatpak for Linux. On Android, install the signed APK on a device with Google Play Services and choose Connect.",
-    "guide": "https://github.com/IllyaYalovyy/axiotask#install-and-run",
+    "guide": "https://github.com/IllyaYalovyy/axiotask#install",
     "image": "images/axiotask.webp",
-    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/axiotask/main/test/goldens/linux/quick_capture_light.png",
-    "alt": "Axiotask quick capture, smart views and task details on Linux"
+    "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/axiotask/main/test/ui/goldens/linux/shell_desktop.png",
+    "alt": "Axiotask desktop task list with quick capture, smart views and sorting"
+  },
+  {
+    "repo": "axiolog",
+    "name": "Axiolog",
+    "category": "Desktop applications",
+    "platform": "Linux",
+    "description": "Keep a local Markdown journal, capture tasks with context, search notes by tag and explore connections in a knowledge base.",
+    "instructions": "Install the x86-64 RPM for Fedora 44 or 45, or the DEB for Ubuntu 24.04 or newer. Launch Axiolog from your desktop menu.",
+    "guide": "https://github.com/IllyaYalovyy/axiolog#install",
+    "image": "images/axiolog.webp",
+    "alt": "Axiolog journal showing quick capture, tagged entries and scheduled tasks"
   },
   {
     "repo": "axiomd",
@@ -109,16 +120,10 @@
     "description": "Render an MP3 as a music-reactive video using shader presets and GPU or software rendering.",
     "instructions": "Install FFmpeg, clone the repository and run cargo install --path crates/avz-cli. Check the installation with avz --version.",
     "guide": "https://github.com/IllyaYalovyy/avz#install",
-    "videos": ["Hh4fcABbGKo", "u0yEHUFGLmU"]
-  },
-  {
-    "repo": "axiolog",
-    "name": "Axiolog",
-    "category": "Project designs",
-    "platform": "Design stage",
-    "description": "A proposed graph-based outliner for daily journaling, search and note discovery.",
-    "instructions": "The repository currently contains design documents. Read the project vision for the planned workflow.",
-    "guide": "https://github.com/IllyaYalovyy/axiolog/blob/main/VISION.md"
+    "videos": [
+      "Hh4fcABbGKo",
+      "u0yEHUFGLmU"
+    ]
   },
   {
     "id": "infestus-frontier",
@@ -167,5 +172,16 @@
     "description": "Take turns placing Xs and Os on an open-ended grid. Line up five horizontally, vertically or diagonally to win. Play against a friend on the same device or challenge the computer.",
     "image": "images/crossgridfive.webp",
     "alt": "Red Xs and blue Os cluster near the center of the CrossGridFive board. A ring highlights the most recent X."
+  },
+  {
+    "id": "prefref",
+    "name": "PrefRef · Preferans",
+    "category": "Games",
+    "platform": "Game · Linux · Windows · Android",
+    "status": "In development · Private preview",
+    "description": "A retro-style three-player Preferans (Preference) card game with computer opponents, pass-and-play, five rule conventions, a practice coach, and English, Ukrainian and Russian language options.",
+    "instructions": "Public distribution is being prepared.",
+    "image": "images/prefref.webp",
+    "alt": "Three-player Preferans game on green felt with a hand of cards and the current trick"
   }
 ]
