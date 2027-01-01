@@ -76,8 +76,8 @@
     "category": "Panel applets & extensions",
     "platform": "COSMIC",
     "description": "Track system resources in the panel, with a meter for each CPU core and detailed readings a click away.",
-    "instructions": "Download the Fedora 45 x86_64 RPM and SHA256SUMS, verify the checksum, install with dnf and add Pulse to the panel.",
-    "guide": "https://github.com/IllyaYalovyy/cosmic-ext-applet-pulse#fedora-rpm",
+    "instructions": "On Fedora 45 x86-64, enable etf2026/cosmic-ext-applet-pulse with dnf copr enable, then install cosmic-ext-applet-pulse. A standalone release RPM and checksum are also available.",
+    "guide": "https://github.com/IllyaYalovyy/cosmic-ext-applet-pulse#install-on-fedora-45-x86_64",
     "image": "images/pulse.webp",
     "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/cosmic-ext-applet-pulse/main/docs/pulse-readings.png",
     "alt": "Pulse in the COSMIC panel with CPU, memory, network and disk readings"

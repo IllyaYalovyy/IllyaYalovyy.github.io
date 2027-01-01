@@ -1,14 +1,14 @@
 {
   "RetroWork": {
-    "guide": "3f2bd4603d066134e25bed9eda4b8c9f0a59e2cb",
+    "guide": "943363959e4816520ee4359a28d9ec57ec93d373",
     "screenshot": "a31a68ae5b136d8802ab7b4cd07b69b596e48a06"
   },
   "astrofarer": {
-    "guide": "a1b197cdd0ca890430499cf1b1013e61897ac6b7",
+    "guide": "a79594c5d345c720e46fc1fd96f7954a18564e13",
     "screenshot": "fa197a5e120621314448becfa2c948928b752c0c"
   },
   "avz": {
-    "guide": "13003fb38a66aa56b6123ce00fb84b81f1a3ffe2"
+    "guide": "cafcc378f8ea760c817babdb390f34d72fdbce96"
   },
   "axiolog": {
     "guide": "20ee7ea71c9b2693ddf10b6b37aa7f7381b2edaf"
@@ -22,14 +22,15 @@
     "screenshot": "540929e10ee439ffe3c1fe7da4619bd7abe84210"
   },
   "cosmic-ext-applet-ai-quota": {
-    "guide": "020c2d0c841fcd4ccfcf8f9ca146d3c05dba7eb8",
+    "guide": "158a75dd801557051475739d924093104c4c3798",
     "screenshot": "238a60bf8364465071265820a7657bf9d017f37d"
   },
   "cosmic-ext-applet-pulse": {
-    "guide": "43137d424a253f6fd8aea339d87d4882bc4216a1"
+    "guide": "74fa65473b68cd82ee8868370993e8fe3213a2bf",
+    "screenshot": "ab495f93c4d1abec16a5cb26e362638b25e2a66d"
   },
   "ktask-rs": {
-    "guide": "1c6984ade13b5880f9ec3c4c9979a401d34e3fe3",
+    "guide": "5d148baec83bc1e313e079003488b8f1715d844d",
     "screenshot": "c36f3dde6b94dc6dc92eb48bf4a7c1faa47482db"
   },
   "rttx": {
