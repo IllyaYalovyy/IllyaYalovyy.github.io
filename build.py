@@ -40,6 +40,8 @@ def card(project):
         tracking = " data-github"
     else:
         version = escape(project["status"])
+        if project.get("guide"):
+            links = f'<div class="links">{link(project["guide"], "Download")}</div>'
     preview = ""
     screenshots = ([project] if "image" in project else []) + project.get("screenshots", [])
     for screenshot in screenshots:

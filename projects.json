@@ -131,10 +131,11 @@
     "category": "Games",
     "platform": "Minecraft mod",
     "description": "Grow and evolve a living industrial colony across the Overworld, Nether and End.",
-    "status": "Submitted to CurseForge",
-    "instructions": "Built for Minecraft Java Edition 1.21.1 with NeoForge. A public download has yet to be confirmed.",
+    "status": "0.1.0-dev.2 · Beta",
+    "instructions": "Download the mod from CurseForge for Minecraft Java Edition 1.21.1 with NeoForge and Java 21. Install Modonomicon and GeckoLib on client and server.",
     "image": "images/infestus-frontier.webp",
-    "alt": "In-game view of the colony’s capsule stem"
+    "alt": "In-game view of the colony’s capsule stem",
+    "guide": "https://www.curseforge.com/minecraft/mc-mods/infestus-frontier/files/9741087"
   },
   {
     "id": "infestia",
@@ -142,10 +143,11 @@
     "category": "Games",
     "platform": "Minecraft modpack",
     "description": "A technical preview of Infestus Frontier with an in-game guidebook, advancements and JEI recipe lookup.",
-    "status": "Preparing first public pack",
-    "instructions": "Targets Minecraft 1.21.1, NeoForge and Java 21. The pack recommends 6 GB of memory and a new world. A public installer has yet to be confirmed.",
+    "status": "0.1.0-preview.2 · Beta",
+    "instructions": "Install via CurseForge. Targets Minecraft 1.21.1, NeoForge and Java 21; start with 6 GB of memory and a new world.",
     "image": "images/infestia.webp",
-    "alt": "In-game view of the grown bio-furnace featured in Infestia"
+    "alt": "In-game view of the grown bio-furnace featured in Infestia",
+    "guide": "https://www.curseforge.com/minecraft/modpacks/infestia/files/9741353"
   },
   {
     "id": "klad",
