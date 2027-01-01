@@ -5,7 +5,7 @@
     "category": "Desktop applications",
     "platform": "Linux · COSMIC",
     "description": "Arrange local and SSH terminal panes in tabs. Host-side servers keep programs, screens and scrollback alive across disconnects and window restarts. The GTK4 version is on hold.",
-    "instructions": "Version 2 (alpha) is distributed as rttx-iced for Linux x86-64. Download its DEB or matching Fedora 44/45 RPM when available. Remove the GTK4 rttx package before installing.",
+    "instructions": "Version 2 (alpha) is available as rttx-iced for Linux x86-64. Download the DEB or matching Fedora 44/45 RPM. Remove the GTK4 rttx package before installing.",
     "guide": "https://github.com/IllyaYalovyy/rttx#install",
     "image": "images/rttx.webp",
     "imageSource": "https://raw.githubusercontent.com/IllyaYalovyy/rttx/main/crates/rttx/tests/screens/tools-hosts.png",
